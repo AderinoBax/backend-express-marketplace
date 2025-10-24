@@ -42,7 +42,7 @@ const authenticateToken = (req, res, next) => {
             
             return res.status(401).json({ message: 'Token tidak valid atau kadaluarsa.' });
         }
-        
+        //Aderino Arya Nanda ^_^
         req.user = user; 
         next();
     });
